@@ -77,7 +77,7 @@ jobs:
           provider: badgen
           format: html
       - name: Post PR comment for Shields.io tests
-        uses: peter-evans/create-or-update-comment@e8674b075228eee787fea43ef493e45ece1004c9 # v5
+        uses: peter-evans/create-or-update-comment@ee1792e7f5fa94c6de14b15cce9615664734c35d # v5
         with:
           issue-number: ${{ github.event.pull_request.number }}
           body: |
@@ -98,7 +98,7 @@ jobs:
             ${{ steps.luminance.outputs.badges }}
 
       - name: Post PR comment for Badgen test
-        uses: peter-evans/create-or-update-comment@e8674b075228eee787fea43ef493e45ece1004c9 # v5
+        uses: peter-evans/create-or-update-comment@ee1792e7f5fa94c6de14b15cce9615664734c35d # v5
         with:
           issue-number: ${{ github.event.pull_request.number }}
           body: |
